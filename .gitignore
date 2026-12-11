@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+gradlew.bat
+gradlew
+
+# IDE
+.idea/
+.vscode/
+*.iws
+*.iml
+*.ipr
+
+# Java
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+.flattened-pom.xml
+.dependency-check-data
+
+# Environment variables
+.env
+.test.env
+
+settings.xml 
